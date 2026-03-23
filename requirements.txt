@@ -1,0 +1,6 @@
+google-api-python-client==2.163.0
+google-auth==2.38.0
+google-auth-oauthlib==1.2.1
+python-dotenv==1.0.1
+openai==1.63.0
+tenacity==9.0.0

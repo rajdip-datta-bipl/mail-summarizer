@@ -1,0 +1,1 @@
+0 17 * * * cd D:\python_prac\mail_summarizer && ./scripts/run_daily.sh >> data/cron.log 2>&1
